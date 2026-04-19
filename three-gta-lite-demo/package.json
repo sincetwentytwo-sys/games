@@ -1,0 +1,24 @@
+{
+  "name": "three-gta-lite-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --configLoader runner",
+    "preview": "vite preview",
+    "start:easy": "vite --host 127.0.0.1 --port 4173 --open",
+    "play:built": "vite build && vite preview --host 127.0.0.1 --port 4173 --open",
+    "playtest": "npm run build && node playtest.mjs",
+    "playtest:headed": "npm run build && cross-env PLAYTEST_HEADED=1 node playtest.mjs"
+  },
+  "dependencies": {
+    "stats.js": "^0.17.0",
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "playwright": "^1.59.1",
+    "vite": "^7.0.0"
+  }
+}

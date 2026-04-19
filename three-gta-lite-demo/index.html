@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Courier Heist</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="start-screen" class="start-screen">
+        <div class="start-screen__veil"></div>
+        <div class="start-screen__panel">
+          <p class="start-screen__eyebrow">South Borough After Midnight</p>
+          <h1 class="start-screen__title">Neon Courier Heist</h1>
+          <p class="start-screen__copy">
+            Drop into a dense neon district, jack the orange courier coupe, and beat the patrol units to the green
+            extraction ring before the block locks down.
+          </p>
+          <div class="start-screen__chips">
+            <span>Playable District Slice</span>
+            <span>Third-Person Driving</span>
+            <span>Police Pressure Loop</span>
+          </div>
+          <div class="start-screen__actions">
+            <button id="start-button" class="start-screen__button">Start The Run</button>
+            <p id="start-hint" class="start-screen__hint">After the intro fades, click once on the scene to lock the camera.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud">
+        <div class="hud__card hud__card--title">
+          <p class="hud__eyebrow">Night District</p>
+          <h1>Neon Courier Heist</h1>
+          <div class="title-meta">
+            <span id="stage-pill" class="title-pill">Locate The Coupe</span>
+            <span id="district-text" class="title-district">South Borough</span>
+          </div>
+          <p id="objective-text">
+            Cross the neon district, steal the orange coupe, and dump it in the green extraction ring.
+          </p>
+        </div>
+
+        <div class="hud__card hud__card--status">
+          <div class="wanted-row">
+            <span>Wanted</span>
+            <strong id="wanted-text">Clear</strong>
+          </div>
+          <div class="status-row">
+            <span>Heat</span>
+            <div class="meter">
+              <div id="heat-fill" class="meter__fill"></div>
+            </div>
+          </div>
+          <div class="status-row">
+            <span>State</span>
+            <strong id="status-text">On Foot</strong>
+          </div>
+          <div class="status-row">
+            <span>Ride</span>
+            <strong id="ride-text">On Foot</strong>
+          </div>
+          <div class="status-row">
+            <span>Speed</span>
+            <strong id="speed-text">000 KM/H</strong>
+          </div>
+          <div class="status-row status-row--stacked">
+            <span>Hull</span>
+            <div class="integrity-panel">
+              <div class="meter meter--integrity">
+                <div id="integrity-fill" class="meter__fill meter__fill--integrity"></div>
+              </div>
+              <strong id="integrity-text">No Ride</strong>
+            </div>
+          </div>
+          <div class="status-row">
+            <span>Clock</span>
+            <strong id="clock-text">02:12</strong>
+          </div>
+        </div>
+
+        <div class="hud__card hud__card--controls">
+          <p id="control-text">
+            Move: WASD | Sprint: Shift | Enter Car: E | Camera: Mouse | Reset: R
+          </p>
+          <p id="dispatch-text" class="dispatch-text">
+            Dispatch: South Borough is quiet. Find the courier coupe before the patrol grid lights up.
+          </p>
+        </div>
+
+        <div class="hud__card hud__card--minimap">
+          <div class="minimap__header">
+            <span>District View</span>
+            <strong id="minimap-status">Live</strong>
+          </div>
+          <canvas id="minimap" width="220" height="220"></canvas>
+        </div>
+
+        <div id="objective-tracker" class="objective-tracker">
+          <span id="tracker-label">Target Coupe</span>
+          <strong id="tracker-distance">84m</strong>
+        </div>
+
+        <div id="danger-overlay" class="danger-overlay is-hidden">
+          <div class="danger-overlay__scan"></div>
+          <div class="danger-overlay__content">
+            <span id="danger-label">Patrol Pressure Rising</span>
+            <strong id="danger-value">Heat 0%</strong>
+          </div>
+        </div>
+
+        <div id="center-banner" class="center-banner is-hidden"></div>
+      </div>
+      <canvas id="scene"></canvas>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

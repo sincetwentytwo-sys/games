@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Pixel Loot Loop</title>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="game-column">
+        <div id="game-shell" class="game-shell">
+          <div id="game-root" class="game-root"></div>
+
+          <section id="status-panel" class="hud-panel status-panel is-collapsed">
+            <div class="panel-heading">
+              <span class="panel-kicker">Run</span>
+              <div class="panel-controls">
+                <button id="hud-toggle-button" class="hud-toggle-button" type="button">
+                  HUD
+                </button>
+                <span id="hp-value" class="panel-pill">HP 4/4</span>
+              </div>
+            </div>
+            <div class="hud-quickline">
+              <span id="quick-saved" class="quick-pill">Saved 0</span>
+              <span id="quick-carry" class="quick-pill">Carry 0 / 7</span>
+              <span id="quick-best" class="quick-pill">Best 0</span>
+            </div>
+            <div class="utility-row">
+              <span id="save-status" class="save-status">Autosave ready</span>
+              <span id="controls-hint" class="controls-hint">
+                Space Pulse | H HUD | B Shop | O Options
+              </span>
+            </div>
+            <div id="hud-details" class="hud-details">
+              <div class="stat-grid">
+                <div class="stat-card">
+                  <span class="stat-label">Saved</span>
+                  <strong id="saved-value" class="stat-value">0</strong>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-label">Bank</span>
+                  <strong id="bank-value" class="stat-value">0</strong>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-label">Carry</span>
+                  <strong id="carry-value" class="stat-value">0 / 7</strong>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-label">Bonus</span>
+                  <strong id="bonus-value" class="stat-value">x1.0</strong>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-label">Night</span>
+                  <strong id="night-value" class="stat-value">1</strong>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-label">Best</span>
+                  <strong id="best-value" class="stat-value">0</strong>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="stage-panel" aria-label="Current night status">
+            <span id="stage-night-value" class="stage-night">Night 1</span>
+            <strong id="stage-timer-value" class="stage-timer">22s left</strong>
+          </section>
+
+          <p id="prompt-chip" class="prompt-chip">
+            Sweep the outer grass for crystal clusters.
+          </p>
+
+          <div id="menu-overlay" class="menu-overlay">
+            <section class="menu-card">
+              <div class="menu-topline">
+                <p id="menu-kicker" class="menu-kicker">Run paused</p>
+                <button id="menu-close-button" class="menu-close-button" type="button">
+                  Resume
+                </button>
+              </div>
+              <h2 id="menu-title">Campfire Shop</h2>
+              <p id="menu-body" class="menu-body">
+                The night freezes while you regroup.
+              </p>
+
+              <div id="menu-shop-section" class="menu-section">
+                <div class="shop-summary">
+                  <span class="shop-summary-label">Bank</span>
+                  <strong id="menu-bank-value" class="shop-summary-value">0</strong>
+                </div>
+                <div class="shop-list">
+                  <button class="shop-button" data-upgrade="boots" type="button">
+                    <span class="shop-name">Boots</span>
+                    <span id="meta-boots" class="shop-meta">Lv.0 | 10 bank</span>
+                  </button>
+                  <button class="shop-button" data-upgrade="bag" type="button">
+                    <span class="shop-name">Bag</span>
+                    <span id="meta-bag" class="shop-meta">Lv.0 | 12 bank</span>
+                  </button>
+                  <button class="shop-button" data-upgrade="magnet" type="button">
+                    <span class="shop-name">Magnet</span>
+                    <span id="meta-magnet" class="shop-meta">Lv.0 | 14 bank</span>
+                  </button>
+                  <button class="shop-button" data-upgrade="heart" type="button">
+                    <span class="shop-name">Heart</span>
+                    <span id="meta-heart" class="shop-meta">Lv.0 | 18 bank</span>
+                  </button>
+                </div>
+              </div>
+
+              <div id="menu-options-section" class="menu-section" hidden>
+                <button id="menu-mute-button" class="option-button" type="button">
+                  Sound: On
+                </button>
+                <div class="option-notes">
+                  <p>Campfire ring blocks monster hits while you stand inside it.</p>
+                  <p>Hotkeys: `Space` pulse, `H` HUD, `B` shop, `O` options, `Esc` resume.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <div id="overlay" class="overlay is-visible">
+            <div class="overlay-card">
+              <p id="overlay-kicker" class="overlay-kicker">Campfire ready</p>
+              <h2 id="overlay-title">Pixel Loot Loop</h2>
+              <p id="overlay-body" class="overlay-body">
+                Move with WASD or the arrow keys, blast a short ember wave with
+                Space, then drag crystals back to the fire before greed gets you.
+              </p>
+              <div id="overlay-actions" class="overlay-actions">
+                <button id="overlay-button" class="overlay-button" type="button">
+                  Start run
+                </button>
+                <button
+                  id="overlay-secondary-button"
+                  class="overlay-secondary-button"
+                  type="button"
+                  hidden
+                >
+                  New run
+                </button>
+              </div>
+              <div id="overlay-reward-tools" class="overlay-reward-tools" hidden>
+                <p id="overlay-reward-summary" class="overlay-reward-summary">
+                  No rerolls banked. Go no-hit, bank big, or rack up kills for more.
+                </p>
+                <button
+                  id="overlay-reroll-button"
+                  class="overlay-reroll-button"
+                  type="button"
+                  disabled
+                >
+                  No rerolls
+                </button>
+              </div>
+              <div id="overlay-choice-list" class="overlay-choice-list" hidden>
+                <button id="reward-button-0" class="choice-button" type="button">
+                  <span id="reward-label-0" class="choice-label">Ember Edge</span>
+                  <span id="reward-meta-0" class="choice-meta">Attacks hit harder.</span>
+                </button>
+                <button id="reward-button-1" class="choice-button" type="button">
+                  <span id="reward-label-1" class="choice-label">Quick Wick</span>
+                  <span id="reward-meta-1" class="choice-meta">Swing faster between dodges.</span>
+                </button>
+                <button id="reward-button-2" class="choice-button" type="button">
+                  <span id="reward-label-2" class="choice-label">Long Reach</span>
+                  <span id="reward-meta-2" class="choice-meta">Cut a wider lane through mobs.</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

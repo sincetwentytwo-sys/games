@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds
+dist/
+build/
+release/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Playtest — keep JSON results, skip video/png artifacts (regenerated each run)
+three-gta-lite-demo/playtest-artifacts/*.webm
+three-gta-lite-demo/playtest-artifacts/*.png
+three-gta-lite-demo/dev-server.*
+three-gta-lite-demo/devserver.*
+three-gta-lite-demo/preview.log
+three-gta-lite-demo/playtest.log
+three-gta-lite-demo/dev-verif*
+three-gta-lite-demo/dev-check.png
+three-gta-lite-demo/start-screen-check.png
+three-gta-lite-demo/claude-medieval-review.png
+three-gta-lite-demo/dev-console-check.json
+
+# Unity
+unity-gta-lite/Library/
+unity-gta-lite/Temp/
+unity-gta-lite/Obj/
+unity-gta-lite/Logs/
+unity-gta-lite/UserSettings/
+unity-gta-lite/MemoryCaptures/
+unity-gta-lite/*.csproj
+unity-gta-lite/*.sln
+unity-gta-lite/*.user

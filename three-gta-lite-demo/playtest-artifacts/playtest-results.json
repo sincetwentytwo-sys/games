@@ -1,0 +1,563 @@
+{
+  "url": "http://127.0.0.1:51943/?autotest=1&render=0",
+  "checks": {
+    "mouseRightTurnsRight": true,
+    "onFootDMovesRight": true,
+    "canEnterCar": true,
+    "driveDSteersRight": true,
+    "drivingCameraAboveGround": true,
+    "drivingMovesCar": true,
+    "getawayEscapesStartPocket": true,
+    "trafficMoves": true,
+    "trafficRideCameraNotTooClose": true,
+    "trafficAvoidsStoppedPlayerCar": true
+  },
+  "measurements": {
+    "cameraYawDelta": -0.5499999999999998,
+    "lookProbeScreenDelta": -0.25951472753147337,
+    "walkRightDelta": 7.254890061722451,
+    "driveRotationDelta": -1.596694384608952,
+    "driveRightDistance": 10.698868815984776,
+    "getawayBoulevardProgress": 34.09232521562119,
+    "trafficMovementDelta": 14.706809053553837,
+    "trafficRideCameraDistance": 19.296197571167536,
+    "trafficAvoidanceGap": 10.213343068629598
+  },
+  "states": {
+    "bootState": {
+      "mode": "on-foot",
+      "mission": "find-car",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "Press E to hijack the orange coupe",
+      "player": {
+        "x": -31.4,
+        "z": 42.1,
+        "yaw": 0,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 2.57610597594363,
+        "pitch": 0.34,
+        "x": -34.43684547571204,
+        "y": 2.2971338261847283,
+        "z": 47.38064649106975,
+        "forward": {
+          "x": 0.5192502169379516,
+          "y": 0.24681133104016723,
+          "z": -0.8182074181282342
+        },
+        "right": {
+          "x": 0.8443279255020149,
+          "y": 0,
+          "z": 0.535826794978997
+        }
+      },
+      "getawayCar": {
+        "x": -28,
+        "z": 47.8,
+        "rotation": 1.5707963267948966,
+        "speed": 0,
+        "distance": 6.637017402418042,
+        "onRoad": true,
+        "inStartPocket": true,
+        "inNorthBoulevard": true
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": -42.94804424299937,
+          "speed": 10.265008856083268
+        },
+        {
+          "x": -85.14147805858391,
+          "z": 46,
+          "speed": 9.614409703232921
+        }
+      ]
+    },
+    "trafficMotionState": {
+      "mode": "on-foot",
+      "mission": "find-car",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "Press E to hijack the orange coupe",
+      "player": {
+        "x": -31.4,
+        "z": 42.1,
+        "yaw": 0,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 2.57610597594363,
+        "pitch": 0.34,
+        "x": -35.340083562682736,
+        "y": 2.2000119872664596,
+        "z": 48.308639372267855,
+        "forward": {
+          "x": 0.5192502169379516,
+          "y": 0.24681133104016723,
+          "z": -0.8182074181282342
+        },
+        "right": {
+          "x": 0.8443279255020149,
+          "y": 0,
+          "z": 0.535826794978997
+        }
+      },
+      "getawayCar": {
+        "x": -28,
+        "z": 47.8,
+        "rotation": 1.5707963267948966,
+        "speed": 0,
+        "distance": 6.637017402418042,
+        "onRoad": true,
+        "inStartPocket": true,
+        "inNorthBoulevard": true
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": -28.241235189445536,
+          "speed": 14.031377260280198
+        },
+        {
+          "x": -71.3667907056074,
+          "z": 46,
+          "speed": 13.14206461702301
+        }
+      ]
+    },
+    "lookRightState": {
+      "mode": "on-foot",
+      "mission": "find-car",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "Press E to hijack the orange coupe",
+      "player": {
+        "x": -31.4,
+        "z": 42.1,
+        "yaw": 0,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 2.02610597594363,
+        "pitch": 0.34,
+        "x": -37.5011344814055,
+        "y": 2.2000022641021793,
+        "z": 45.8955329007679,
+        "forward": {
+          "x": 0.8703401110962778,
+          "y": 0.24681133104016728,
+          "z": -0.42613643107237376
+        },
+        "right": {
+          "x": 0.43974043849573086,
+          "y": 0,
+          "z": 0.8981249059855662
+        }
+      },
+      "getawayCar": {
+        "x": -28,
+        "z": 47.8,
+        "rotation": 1.5707963267948966,
+        "speed": 0,
+        "distance": 6.637017402418042,
+        "onRoad": true,
+        "inStartPocket": true,
+        "inNorthBoulevard": true
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": -25.30799561534408,
+          "speed": 14.105902584860315
+        },
+        {
+          "x": -68.61946068197715,
+          "z": 46,
+          "speed": 13.21186650553819
+        }
+      ]
+    },
+    "walkRightState": {
+      "mode": "on-foot",
+      "mission": "find-car",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "Press E to hijack the orange coupe",
+      "player": {
+        "x": -28.216898838996297,
+        "z": 50.623853052119514,
+        "yaw": 0.3044191333163867,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 2.02610597594363,
+        "pitch": 0.34,
+        "x": -35.02133011872855,
+        "y": 2.200000000759522,
+        "z": 53.22639014340053,
+        "forward": {
+          "x": 0.8703401110962778,
+          "y": 0.24681133104016728,
+          "z": -0.42613643107237376
+        },
+        "right": {
+          "x": 0.43974043849573086,
+          "y": 0,
+          "z": 0.8981249059855662
+        }
+      },
+      "getawayCar": {
+        "x": -28,
+        "z": 47.8,
+        "rotation": 1.5707963267948966,
+        "speed": 0,
+        "distance": 2.8321707516183863,
+        "onRoad": true,
+        "inStartPocket": true,
+        "inNorthBoulevard": true
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": -11.137752877761972,
+          "speed": 14.19427793029248
+        },
+        {
+          "x": -55.34733192072064,
+          "z": 46,
+          "speed": 13.2946405966824
+        }
+      ]
+    },
+    "enteredCarState": {
+      "mode": "driving",
+      "mission": "escape",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "",
+      "player": {
+        "x": -28,
+        "z": 47.8,
+        "yaw": 0.3044191333163867,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0.32,
+        "x": -36.62707075897581,
+        "y": 3.181112439716244,
+        "z": 48.194290969797876,
+        "forward": {
+          "x": 0.9726953936345913,
+          "y": 0.2320854825318624,
+          "z": 5.956041501799886e-17
+        },
+        "right": {
+          "x": -6.123233995736767e-17,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "getawayCar": {
+        "x": -28,
+        "z": 47.8,
+        "rotation": 1.5707963267948966,
+        "speed": 0,
+        "distance": 0,
+        "onRoad": true,
+        "inStartPocket": true,
+        "inNorthBoulevard": true
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": -8.180271079872716,
+          "speed": 14.196806883996658
+        },
+        {
+          "x": -52.57729615227507,
+          "z": 46,
+          "speed": 13.297009264588427
+        }
+      ]
+    },
+    "driveRightState": {
+      "mode": "driving",
+      "mission": "escape",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "",
+      "player": {
+        "x": -22.429221153950206,
+        "z": 56.93412376695518,
+        "yaw": 0.3044191333163867,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0.32,
+        "x": -30.78319089619348,
+        "y": 3.3900413895972714,
+        "z": 57.70060484058647,
+        "forward": {
+          "x": 0.9726953936345913,
+          "y": 0.2320854825318624,
+          "z": 5.956041501799886e-17
+        },
+        "right": {
+          "x": -6.123233995736767e-17,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "getawayCar": {
+        "x": -22.429221153950206,
+        "z": 56.93412376695518,
+        "rotation": -0.025898057814055478,
+        "speed": 11.017009180900985,
+        "distance": 0,
+        "onRoad": false,
+        "inStartPocket": false,
+        "inNorthBoulevard": false
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": 8.97702356985649,
+          "speed": 14.199891644315672
+        },
+        {
+          "x": -41.67167301362254,
+          "z": 52.73695870186495,
+          "speed": 5.922458765981099
+        }
+      ]
+    },
+    "enteredPocketState": {
+      "mode": "driving",
+      "mission": "escape",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "",
+      "player": {
+        "x": -28,
+        "z": 47.8,
+        "yaw": 0,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0.32,
+        "x": -35.82658965840998,
+        "y": 3.235894182024273,
+        "z": 48.99961647321548,
+        "forward": {
+          "x": 0.9726953936345913,
+          "y": 0.2320854825318624,
+          "z": 5.956041501799886e-17
+        },
+        "right": {
+          "x": -6.123233995736767e-17,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "getawayCar": {
+        "x": -28,
+        "z": 47.8,
+        "rotation": 1.5707963267948966,
+        "speed": 0,
+        "distance": 0,
+        "onRoad": true,
+        "inStartPocket": true,
+        "inNorthBoulevard": true
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": -45.15485366436792,
+          "speed": 6.275900930065332
+        },
+        {
+          "x": -87.20841927718966,
+          "z": 46,
+          "speed": 5.878132561258374
+        }
+      ]
+    },
+    "escapePocketState": {
+      "mode": "driving",
+      "mission": "escape",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "",
+      "player": {
+        "x": 6.092325215621191,
+        "z": 47.8,
+        "yaw": 0,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0.32,
+        "x": -4.807638126134554,
+        "y": 3.2000000002806686,
+        "z": 46.95150364311886,
+        "forward": {
+          "x": 0.9726953936345913,
+          "y": 0.2320854825318624,
+          "z": 5.956041501799886e-17
+        },
+        "right": {
+          "x": -6.123233995736767e-17,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "getawayCar": {
+        "x": 6.092325215621191,
+        "z": 47.8,
+        "rotation": 1.5707963267948966,
+        "speed": 18.26054422051953,
+        "distance": 0,
+        "onRoad": true,
+        "inStartPocket": false,
+        "inNorthBoulevard": true
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": -14.68579967638481,
+          "speed": 14.188477166634154
+        },
+        {
+          "x": -58.670502513796976,
+          "z": 46,
+          "speed": 13.289207487058757
+        }
+      ]
+    },
+    "enteredTrafficState": {
+      "mode": "driving",
+      "mission": "find-car",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "",
+      "player": {
+        "x": -88,
+        "z": -46,
+        "yaw": 0,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 0,
+        "pitch": 0.32,
+        "x": -71.6546378735088,
+        "y": 3.2000000000530116,
+        "z": -35.74464151482752,
+        "forward": {
+          "x": 0,
+          "y": 0.2320854825318624,
+          "z": 0.9726953936345913
+        },
+        "right": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        }
+      },
+      "getawayCar": {
+        "x": -28,
+        "z": 47.8,
+        "rotation": 1.5707963267948966,
+        "speed": 0,
+        "distance": 111.34828242950135,
+        "onRoad": true,
+        "inStartPocket": true,
+        "inNorthBoulevard": true
+      },
+      "trafficSample": [
+        {
+          "x": -88,
+          "z": -46,
+          "speed": 0
+        },
+        {
+          "x": -87.20841927718966,
+          "z": 46,
+          "speed": 5.878132561258374
+        }
+      ]
+    },
+    "trafficAvoidanceState": {
+      "mode": "on-foot",
+      "mission": "busted",
+      "pointerLocked": false,
+      "keys": [],
+      "promptText": "Press E to hijack the orange coupe",
+      "player": {
+        "x": -41.4,
+        "z": -6,
+        "yaw": 0,
+        "jumpOffset": 0
+      },
+      "camera": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0.32,
+        "x": -48.91440841693316,
+        "y": 2.213123728736942,
+        "z": -5.982124303473359,
+        "forward": {
+          "x": 0.9726953936345913,
+          "y": 0.2320854825318624,
+          "z": 5.956041501799886e-17
+        },
+        "right": {
+          "x": -6.123233995736767e-17,
+          "y": 0,
+          "z": 1
+        }
+      },
+      "getawayCar": {
+        "x": -46,
+        "z": -6,
+        "rotation": 0,
+        "speed": 0,
+        "distance": 4.600000000000001,
+        "onRoad": true,
+        "inStartPocket": false,
+        "inNorthBoulevard": false
+      },
+      "trafficSample": [
+        {
+          "x": -44.920683213722334,
+          "z": -16.156153401381033,
+          "speed": 0.695398290652374
+        },
+        {
+          "x": -73.55183334750166,
+          "z": 46,
+          "speed": 13.048145221012383
+        }
+      ]
+    }
+  },
+  "projections": {
+    "beforeLookProjection": {
+      "x": 0.009376310224764244,
+      "y": 0.39342725323537026,
+      "z": 0.9927411425438752,
+      "visible": true
+    },
+    "afterLookProjection": {
+      "x": -0.2501384173067091,
+      "y": 0.4189816372767786,
+      "z": 0.9922313694377288,
+      "visible": true
+    }
+  },
+  "consoleMessages": []
+}
